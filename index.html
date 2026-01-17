@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Google Search Helper</title>
+  <style>
+    body{
+      margin:0; min-height:100vh; display:grid; place-items:center;
+      font-family: Arial, sans-serif; background:#0b1220; color:#e8eefc;
+      padding:24px;
+    }
+    .card{
+      width:min(700px, 100%);
+      background:#111b33; border:1px solid #22345f; border-radius:16px;
+      padding:20px; box-shadow:0 10px 40px rgba(0,0,0,.35);
+    }
+    h1{ margin:0 0 12px; }
+    input{
+      width:100%; padding:12px; border-radius:10px;
+      border:1px solid #2a3d6e; background:#0f1730; color:#e8eefc;
+      outline:none;
+    }
+    button{
+      width:100%; margin-top:12px; padding:12px; border-radius:10px;
+      border:0; background:#2d6cff; color:white; font-weight:700; cursor:pointer;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>Google Search</h1>
+
+    <!-- When you press Enter or click the button, it goes to Google -->
+    <form action="https://www.google.com/search" method="GET" target="_blank">
+      <input name="q" placeholder="Type anything... then press Search" />
+      <button type="submit">Search</button>
+    </form>
+  </div>
+</body>
+</html>
